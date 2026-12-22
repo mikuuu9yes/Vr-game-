@@ -1,0 +1,14 @@
+{
+  "name": "VR Game",
+  "short_name": "VR Game",
+  "start_url": "https://github.io",
+  "scope": "https://github.io",
+  "display": "fullscreen",
+  "icons": [
+    {
+      "src": "https://github.io",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
